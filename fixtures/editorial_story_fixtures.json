@@ -1,0 +1,54 @@
+{
+  "challenger_rising_leader_unchanged": {
+    "id": "chg1",
+    "type": "MARKET_SHOCK",
+    "market": "Multi test",
+    "change": 0.12,
+    "curr_price": 0.28,
+    "new_price": 0.28,
+    "volume24h": 150000,
+    "leading_outcome": "Beta",
+    "raw_data": {
+      "markets": [
+        {"groupItemTitle": "Alpha", "outcomePrices": "[0.65,0.35]"},
+        {"groupItemTitle": "Beta", "outcomePrices": "[0.28,0.72]"}
+      ]
+    }
+  },
+  "leader_flip_threshold": {
+    "id": "lf1",
+    "type": "THRESHOLD_CROSS",
+    "market": "Cross test",
+    "change": 0.05,
+    "curr_price": 0.52,
+    "new_price": 0.52,
+    "volume24h": 200000,
+    "raw_data": {}
+  },
+  "volume_spike_no_reorder": {
+    "id": "vs1",
+    "type": "VOLUME_SURGE",
+    "market": "Vol test",
+    "change": 0.01,
+    "curr_price": 0.45,
+    "volume24h": 500000,
+    "surge_ratio": 4.0,
+    "raw_data": {}
+  },
+  "new_listing_sports": {
+    "type": "NEW_LISTING",
+    "id": "fixture-nba-1",
+    "market": "Knicks vs. Hawks",
+    "market_type": "SPORTS_MATCH",
+    "curr_price": 0.61,
+    "volume24h": 561000,
+    "surge_ratio": 5.6,
+    "category": "sports",
+    "description": "",
+    "raw_data": {}
+  },
+  "reply_pair": {
+    "main_post_body": "Early activity is building in Knicks vs. Hawks, with pricing forming in the low-60s as opening turnover builds.",
+    "event_ref": "new_listing_sports"
+  }
+}

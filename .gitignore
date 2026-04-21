@@ -1,0 +1,58 @@
+# Environment & Secrets
+.env
+api_key.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+venv/
+venv_py13/
+.venv/
+
+# Logs
+*.log
+bot.log.*
+
+# Runtime state (regenerated automatically)
+market_states.json
+market_family_state.json
+story_editorial_state.json
+posted_events.json
+news_archive.json
+editorial_state.json
+journalism_last_posted.json
+roundup_state.json
+editorial_language_memory.json
+bot_report.json
+strategy_state.json
+tweet_performance.json
+x_publish_state.json
+engagement_state.json
+fetch_cache_last_good.json
+
+# Local run / export artifacts
+published_tweets*
+run_published_*.csv
+run_skipped_*.csv
+run_summary_*.md
+run_detailed_summary_*.md
+exported_posts*
+
+# Engagement: generated follower list (may contain real account IDs)
+engagement_from_following_verified.json
+
+# Polymarket data dumps
+polymarket_markets.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

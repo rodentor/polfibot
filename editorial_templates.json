@@ -1,0 +1,43 @@
+{
+  "WHALE_ALERT": [
+  "A {trade_desc} just landed on {subj}. The market is pricing this at {curr_p}%, with {vol24}.",
+  "A {trade_desc} settled on {subj}. Current consensus sits at {curr_p}%, backed by {vol24}.",
+  "{subj} recorded a {trade_desc}. The market now sits at {curr_p}%, with {vol24} in daily activity.",
+  "A {trade_desc} was placed on {subj}. Probability is now at {curr_p}%, with {vol24} traded today.",
+  "Capital move on {subj}: a {trade_desc}. Current pricing: {curr_p}%, with {vol24}."
+],
+  "MARKET_SHOCK": [
+    "Sharp move on {subj}: probability shifted {pts}pp, from {old_p}% to {curr_p}%.{time_note}{vol_note}",
+    "We're seeing a sharp {pts}pp {direction} on {subj}: from {old_p}% to {curr_p}%.{time_note}{vol_note}",
+    "Momentum is shifting for {subj} — {pts}pp {direction}, from {old_p}% to {curr_p}%.{time_note}{vol_note}",
+    "Consensus check: {subj} probability {direction} {pts}pp, from {old_p}% to {curr_p}%.{time_note}{vol_note}",
+    "{subj} {direction}s from {old_p}% to {curr_p}% ({pts}pp).{vol_note}"
+  ],
+  "VOLUME_SURGE": [
+    "Volume is surging on {subj}, reaching {ratio}x normal levels ({vol24}) in 24h. Market maintains {curr_p}%.",
+    "Unusual capital velocity: {subj} sees {vol24} traded today, {ratio}x above the daily average. Currently at {curr_p}%.",
+    "A sudden {ratio}x jump in {subj} volume is drawing high engagement. {vol24} traded as consensus holds at {curr_p}%.",
+    "Liquidity is pooling on {subj} with {vol24} in 24h volume ({ratio}x average). Pricing remains near {curr_p}%.",
+    "Capital inflow anomaly: {subj} trading has spiked to {vol24} ({ratio}x normal). Market pricing stabilizes at {curr_p}%."
+  ],
+  "MARKET_PULSE": [
+    "Current market pulse: {subj_str}.{time_note}{vol_note}",
+    "We're monitoring {subj_str} as{vol_note}{time_note}",
+    "Snapshot of position-taking on {subj_str}.{vol_note}",
+    "Radar update: {subj_str} as momentum{vol_note}{time_note}",
+    "Consensus check: {subj_str}.{vol_note}",
+    "Race dynamics: {subj_str} with {vol_note} at stake."
+  ],
+  "THRESHOLD_CROSS": [
+    "{subj} just breached the critical 50% threshold: {old_p}% → {new_p}%.{vol_note}",
+    "A major shift in consensus as {subj} flips above 50%, now pricing at {new_p}%.",
+    "Momentum has officially crossed the midline for {subj}, moving from {old_p}% to {new_p}%.{vol_note}",
+    "Threshold event: {subj} breaks through the 50% barrier, currently sitting at {new_p}%."
+  ],
+  "EXPIRING_SOON": [
+    "Time is running out for {subj} — resolution arrives in {h_str}.{stake_note}",
+    "Approaching the finish line: {subj} resolves in {h_str} with {stake_note}",
+    "Final hours of trading for {subj}. Market closes in {h_str}.{stake_note}",
+    "Countdown to resolution: {subj} has {h_str} remaining. {stake_note}"
+  ]
+}

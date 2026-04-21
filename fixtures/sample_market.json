@@ -1,0 +1,18 @@
+{
+  "id": "fixture-001",
+  "market": "Will the Federal Reserve cut rates in June 2026?",
+  "entity_name": "Federal Reserve",
+  "leading_outcome": "Yes",
+  "curr_price": 0.67,
+  "new_price": 0.67,
+  "old_price": 0.54,
+  "change": 0.13,
+  "volume24h": 284000,
+  "total_volume": 4200000,
+  "hours_left": 58,
+  "market_type": "BINARY",
+  "category": "finance",
+  "url": "https://polymarket.com/event/fed-rate-cut-june-2026",
+  "surge_ratio": 2.8,
+  "archetype_data": {}
+}

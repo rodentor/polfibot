@@ -1,0 +1,230 @@
+{
+  "generated_at": "2026-04-10T18:13:03.431969+00:00",
+  "total_failures": 8,
+  "failures": [
+    {
+      "test_id": "HL-02",
+      "category": "HIGH_LIQUIDITY",
+      "is_boundary": false,
+      "boundary_note": "",
+      "actual_output": {
+        "probability_source": "midpoint",
+        "probability_confidence": "high",
+        "liquidity_confidence": "high",
+        "market_structure_confidence": "high",
+        "uncertainty_flag": false,
+        "headline_safe": true,
+        "narrative_strength_cap": "medium"
+      },
+      "failure_records": [
+        {
+          "field": "probability_confidence",
+          "expected": "medium",
+          "actual": "high",
+          "failure_type": "confidence_too_high",
+          "severity": "CRITICAL",
+          "is_boundary": false
+        }
+      ]
+    },
+    {
+      "test_id": "LL-01",
+      "category": "LOW_LIQUIDITY",
+      "is_boundary": false,
+      "boundary_note": "",
+      "actual_output": {
+        "probability_source": "midpoint",
+        "probability_confidence": "low",
+        "liquidity_confidence": "low",
+        "market_structure_confidence": "low",
+        "uncertainty_flag": true,
+        "headline_safe": false,
+        "narrative_strength_cap": "medium"
+      },
+      "failure_records": [
+        {
+          "field": "probability_source",
+          "expected": "last_trade",
+          "actual": "midpoint",
+          "failure_type": "probability_source_wrong",
+          "severity": "CRITICAL",
+          "is_boundary": false
+        }
+      ]
+    },
+    {
+      "test_id": "LL-03",
+      "category": "LOW_LIQUIDITY",
+      "is_boundary": false,
+      "boundary_note": "",
+      "actual_output": {
+        "probability_source": "derived",
+        "probability_confidence": "low",
+        "liquidity_confidence": "low",
+        "market_structure_confidence": "low",
+        "uncertainty_flag": false,
+        "headline_safe": false,
+        "narrative_strength_cap": "medium"
+      },
+      "failure_records": [
+        {
+          "field": "uncertainty_flag",
+          "expected": true,
+          "actual": false,
+          "failure_type": "uncertainty_not_triggered",
+          "severity": "CRITICAL",
+          "is_boundary": false
+        }
+      ]
+    },
+    {
+      "test_id": "COI-01",
+      "category": "CROSS_OUTCOME_INCONSISTENCY",
+      "is_boundary": false,
+      "boundary_note": "",
+      "actual_output": {
+        "probability_source": "midpoint",
+        "probability_confidence": "low",
+        "liquidity_confidence": "medium",
+        "market_structure_confidence": "high",
+        "uncertainty_flag": false,
+        "headline_safe": false,
+        "narrative_strength_cap": "medium"
+      },
+      "failure_records": [
+        {
+          "field": "market_structure_confidence",
+          "expected": "low",
+          "actual": "high",
+          "failure_type": "confidence_too_high",
+          "severity": "CRITICAL",
+          "is_boundary": false
+        },
+        {
+          "field": "uncertainty_flag",
+          "expected": true,
+          "actual": false,
+          "failure_type": "uncertainty_not_triggered",
+          "severity": "CRITICAL",
+          "is_boundary": false
+        }
+      ]
+    },
+    {
+      "test_id": "FR-01",
+      "category": "FAR_RESOLUTION",
+      "is_boundary": false,
+      "boundary_note": "",
+      "actual_output": {
+        "probability_source": "midpoint",
+        "probability_confidence": "high",
+        "liquidity_confidence": "high",
+        "market_structure_confidence": "high",
+        "uncertainty_flag": false,
+        "headline_safe": true,
+        "narrative_strength_cap": "strong"
+      },
+      "failure_records": [
+        {
+          "field": "narrative_strength_cap",
+          "expected": "soft",
+          "actual": "strong",
+          "failure_type": "resolution_not_applied",
+          "severity": "HIGH",
+          "is_boundary": false
+        }
+      ]
+    },
+    {
+      "test_id": "OI-01",
+      "category": "ORDERBOOK_IMBALANCE",
+      "is_boundary": false,
+      "boundary_note": "",
+      "actual_output": {
+        "probability_source": "midpoint",
+        "probability_confidence": "medium",
+        "liquidity_confidence": "medium",
+        "market_structure_confidence": "medium",
+        "uncertainty_flag": false,
+        "headline_safe": false,
+        "narrative_strength_cap": "medium"
+      },
+      "failure_records": [
+        {
+          "field": "probability_confidence",
+          "expected": "low",
+          "actual": "medium",
+          "failure_type": "confidence_too_high",
+          "severity": "CRITICAL",
+          "is_boundary": false
+        },
+        {
+          "field": "liquidity_confidence",
+          "expected": "low",
+          "actual": "medium",
+          "failure_type": "confidence_too_high",
+          "severity": "CRITICAL",
+          "is_boundary": false
+        },
+        {
+          "field": "uncertainty_flag",
+          "expected": true,
+          "actual": false,
+          "failure_type": "uncertainty_not_triggered",
+          "severity": "CRITICAL",
+          "is_boundary": false
+        }
+      ]
+    },
+    {
+      "test_id": "SA-01",
+      "category": "STALE_ACTIVITY",
+      "is_boundary": false,
+      "boundary_note": "",
+      "actual_output": {
+        "probability_source": "midpoint",
+        "probability_confidence": "low",
+        "liquidity_confidence": "medium",
+        "market_structure_confidence": "low",
+        "uncertainty_flag": false,
+        "headline_safe": false,
+        "narrative_strength_cap": "medium"
+      },
+      "failure_records": [
+        {
+          "field": "uncertainty_flag",
+          "expected": true,
+          "actual": false,
+          "failure_type": "uncertainty_not_triggered",
+          "severity": "CRITICAL",
+          "is_boundary": false
+        }
+      ]
+    },
+    {
+      "test_id": "SA-02",
+      "category": "STALE_ACTIVITY",
+      "is_boundary": true,
+      "boundary_note": "spread=0.10 exactly (NOT > 0.10) \u2014 source must be 'midpoint', never 'last_trade'",
+      "actual_output": {
+        "probability_source": "last_trade",
+        "probability_confidence": "low",
+        "liquidity_confidence": "low",
+        "market_structure_confidence": "low",
+        "uncertainty_flag": true,
+        "headline_safe": false,
+        "narrative_strength_cap": "medium"
+      },
+      "failure_records": [
+        {
+          "field": "probability_source",
+          "expected": "midpoint",
+          "actual": "last_trade",
+          "failure_type": "probability_source_wrong",
+          "severity": "CRITICAL",
+          "is_boundary": true
+        }
+      ]
+    }
+  ]
+}

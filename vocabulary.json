@@ -1,0 +1,32 @@
+{
+    "Politics": {
+        "verbs": ["pulls ahead", "trails", "flips", "consolidates", "gains momentum", "secures a lead", "stalls", "cedes ground"],
+        "nouns": ["race", "polling consensus", "voter baseline", "political momentum", "campaign trajectory", "swing states"],
+        "tone": "analytical and macro-focused"
+    },
+    "Geopolitics": {
+        "verbs": ["escalates", "stabilizes", "heightens", "signals", "mediates", "impacts", "shifts"],
+        "nouns": ["diplomatic consensus", "strategic front", "geopolitical risk", "security landscape", "ceasefire talk"],
+        "tone": "serious, objective, and neutral"
+    },
+    "Crypto": {
+        "verbs": ["rallies", "liquidates", "prints", "pumps", "corrects", "breaks out", "holds support", "capitulates"],
+        "nouns": ["on-chain sentiment", "trading volume", "capital inflow", "price action", "liquidity sweep"],
+        "tone": "high-velocity and degen-aware"
+    },
+    "Sports": {
+        "verbs": ["takes the lead", "upsets", "dominates", "fades", "clenches", "rallies late", "secures the advantage"],
+        "nouns": ["matchline", "in-game consensus", "live odds", "momentum", "the favorite"],
+        "tone": "energetic and real-time"
+    },
+    "Finance": {
+        "verbs": ["prices in", "discounts", "stagnates", "outperforms", "corrects"],
+        "nouns": ["interest rate path", "monetary consensus", "yield curve", "fiscal policy"],
+        "tone": "professional and terminal-style"
+    },
+    "Default": {
+        "verbs": ["prices", "rests", "stalls", "drifts", "prints", "stabilizes", "climbs", "drops"],
+        "nouns": ["consensus", "market activity", "momentum", "volume"],
+        "tone": "informative"
+    }
+}
